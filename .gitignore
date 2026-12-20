@@ -1,0 +1,17 @@
+# Maven build files
+target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Compiled Java files
+*.class
+
+# Database credentials
+src/main/resources/db.properties
+src/test/resources/db.properties
+
+# Log files
+*.log
